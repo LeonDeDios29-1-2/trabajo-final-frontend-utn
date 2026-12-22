@@ -1,0 +1,559 @@
+* { 
+    margin:0; 
+    padding:0; 
+    box-sizing:border-box;
+}
+:root{
+    --blanco:#fff; 
+    --verde:#83d6a8; 
+    --verde-claro-oscuro: #65b995;
+    --verde-oscuro:#4fa584;    
+    --verde-oscuro-sombra: #2f9b7855;
+}
+body{
+    height: 80vh;
+    background-image: linear-gradient( 90deg, rgba(0, 22, 32, 0.87), rgba(3, 34, 44, 0.54) 60%, rgba(3, 30, 38, 0.25)), url(/assets/img/paisaje5.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "Roboto", sans-serif;
+    color: #fff;
+    margin: 25px;
+}
+
+.logo{
+    color: var(--verde-oscuro);
+}
+nav{
+    padding: 10px 25px 0 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logoN{
+    color: inherit;
+    text-decoration: none;
+    font-size: 17px; 
+    font-weight:700; 
+    letter-spacing:2px;
+}
+.navtex{
+    display: flex;
+    gap: 20px;
+}
+.navtex a{
+    color: inherit;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+.navtex a:hover {
+    color: var(--verde);
+}
+.navtex2{
+    color: inherit;
+    text-decoration: none;
+    letter-spacing: 1px;
+    background: var(--verde-oscuro);
+    padding: 17px 20px;
+    border-radius: 20px;
+    font-weight: 500;    
+    transition: color 0.3s;    
+}
+.navtex2:hover{
+    background-color: var(--verde-claro-oscuro);
+}
+/* Acá edito el footer donde lo aplico en todas las multipague */
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 105px 25px 115px;
+}
+.ocultar-texto{
+    display: none;
+}
+.logofooter img{
+width: 150px;
+height: auto;
+filter: drop-shadow(0 35px 45px white);
+/* Le consulte a chatGPT para darle sombra al logo */
+}
+.redes h3{
+    padding-bottom: 15px;
+    font-size: 23px;
+    letter-spacing: 1.6px;
+    font-weight: 500;
+}
+.redes div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.accesosdirectos{
+    display: flex;
+    flex-direction: column;
+}
+.redes{
+    filter: drop-shadow(0 35px 45px white);
+} 
+
+.accesosdirectos{
+    filter: drop-shadow(0 35px 45px white);
+}
+.redes a, .accesosdirectos a{
+    color: inherit;
+    text-decoration: none;
+}
+.redes img{
+    width: 55px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.redes div{
+    gap: 10px;
+}
+.accesosdirectos h3{
+    padding-bottom: 15px;
+    font-size: 23px;
+    letter-spacing: 1.6px;
+    font-weight: 500;
+}
+.accesosdirectos a{
+    font-size: 15px;
+    letter-spacing: 1px;
+    font-weight: 300;
+}
+
+/* Acá edito index.html */
+#sectionIndex{
+    display: flex;
+    padding: 10px 25px 10px 25px;
+    text-align: justify;
+    gap: 25px;
+    justify-content: center; 
+}
+#sectionIndex strong{
+    color: var(--verde);
+}
+.hogar{
+    color: var(--verde);
+}
+.h2index{
+    padding-top: 15px;
+    padding-left: 25px;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing:3px; 
+    font-weight:500; 
+}
+.text1{
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    flex-direction: column;
+}
+.text1 h3{
+    font-size:clamp(2.5rem,5vw,5.1rem);
+    /* Acá utilice también chatgpt para poder adaptar la idea del texto y me sugirió esto */
+    padding-right: 125px;
+    font-weight: 700;
+    padding-bottom: 25px;
+}
+.texto{
+    font-size: 13px;
+    font-weight: 300;
+    padding-bottom: 35px;
+}
+.text2{
+    flex-direction: column;
+    width: 50%;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.6;
+}
+.botones{
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+}
+.boton1{
+    color: inherit;
+    text-decoration: none;
+    letter-spacing: 1px;
+    background: var(--verde-oscuro);
+    padding: 17px 20px;
+    border-radius: 20px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s;    
+}
+.boton1:hover{
+    background-color: var(--verde-claro-oscuro);
+}
+.boton2{
+    color: inherit;
+    text-decoration: none;
+    letter-spacing: 1px;
+    background: var(--verde-oscuro);
+    padding: 17px 20px;
+    border-radius: 20px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s;    
+}
+.boton2:hover{
+    background-color: var(--verde-claro-oscuro);
+}
+/* Acá edito asesores.html */
+#asesores{
+    margin: 25px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+#asesores h2{
+    padding: 25px 0 25px 0;
+    font-size: 25px; 
+    font-weight:800; 
+    letter-spacing: 1.6px;
+}
+.asesores-p{
+    padding-bottom: 25px;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.6;
+    text-align: justify;
+}
+.perfil-asesores{
+    display: flex;
+    flex-direction: column;}
+.picasesor{
+    width: 200px;
+    height: auto;
+    border-radius: 50%;
+    /* No se porque no me queda redondo, pero quedo lindo :P */
+    padding: 0 25px 25px 0;
+}
+.asesor{
+    display: flex;
+}
+.asesor-h3{
+    padding: 25px 0 25px 0;
+    font-weight: 600;
+    font-size: 17px;    
+    letter-spacing: 1.1px;
+    text-align: justify;
+}
+.asesor-p{
+    width: 75%;
+    padding-right: 45px;
+    font-weight: 300;
+    font-size: 13px;    
+    letter-spacing: 1.1px;
+    text-align: justify;
+}
+
+/* Acá edito contacto.html */
+#contacto{
+    display: flex;
+    margin: 25px;
+    text-align: justify;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.contacto2{
+    flex-direction: column;
+}
+.contacto-h2{
+    padding: 25px 0 25px 0;
+    font-size: 25px; 
+    font-weight:800; 
+    letter-spacing: 1.6px;
+}
+.contacto-p{
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.6;
+    letter-spacing: 1.3px;
+    padding-bottom: 25px;
+}
+/* Contacto: los tres campos comparten la misma fila en escritorio. */
+.formulario {
+    width: 100%;
+    max-width: 820px;
+    text-align: left;
+    font-size: 15px;
+    letter-spacing: 0.4px;
+}
+.formulario form {
+    display: grid;
+    gap: 20px;
+}
+.form-casillas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-weight: 600;
+    text-shadow: 0 1px 4px #001620;
+}
+.entrada {
+    position: relative;
+}
+.entrada svg {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: #29765d;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    pointer-events: none;
+}
+.campo input, .campo textarea {
+    display: block;
+    width: 100%;
+    padding: 13px 16px;
+    border: 1px solid #bcded1;
+    border-radius: 14px;
+    background: rgba(248, 255, 252, 0.96);
+    color: #12352f;
+    font: 400 16px/1.5 "Roboto", sans-serif;
+    caret-color: #197453;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+.campo input {
+    padding-left: 45px;
+}
+.campo textarea {
+    resize: vertical;
+    min-height: 115px;
+}
+.campo input::placeholder, .campo textarea::placeholder {
+    color: #526962;
+}
+.campo input:hover, .campo textarea:hover {
+    background: white;
+}
+/* El contorno verde marca dónde estamos escribiendo, incluso al navegar con Tab. */
+.campo input:focus, .campo textarea:focus,
+.ofertas input:focus-visible, .acciones button:focus-visible {
+    outline: 3px solid var(--verde);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 6px #062e2b99;
+}
+.send, .ofertas, .acciones {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.send {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+.ofertas {
+    cursor: pointer;
+    text-shadow: 0 1px 4px #001620;
+}
+.ofertas input {
+    width: 19px;
+    height: 19px;
+    accent-color: var(--verde-oscuro);
+    cursor: pointer;
+}
+.acciones button {
+    border: 1px solid transparent;
+    border-radius: 20px;
+    padding: 14px 26px;
+    color: #072e27;
+    background-color: var(--verde-claro-oscuro);
+    font: 600 16px "Roboto", sans-serif;
+    letter-spacing: 0.6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.acciones button:hover {
+    background-color: var(--verde);
+}
+.acciones button[type="reset"] {
+    color: white;
+    background: #09292fc9;
+    border-color: #bcded1;
+}
+.acciones button[type="reset"]:hover {
+    background: #205448;
+}
+/* Acá edito experiencias.html */
+#experiencias{
+    margin: 25px;
+    text-align: justify;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.experiencias-text{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+}
+.experiencias-h1{
+    padding-bottom: 25px;
+    font-size: 35px; 
+    font-weight:800; 
+    letter-spacing: 1.1px;
+}
+.experiencias-h2{
+    padding-bottom: 25px;
+    font-size: 25px; 
+    font-weight:800; 
+    letter-spacing: 1.1px;
+}
+.experiencias-p1{
+    padding-bottom: 25px;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.6;    
+}
+.experiencias-p2{
+    padding-bottom: 25px;
+    font-size: 20px; 
+    font-weight:800; 
+    letter-spacing: 1.1px;    
+}
+.experiencias-cliente-pic{
+    width: 100%;
+    height: auto;
+    border-radius: 25%;
+    padding-bottom: 25px;
+}
+.experiencias-cliente-h2{
+    padding-bottom: 25px;
+    font-size: 25px; 
+    font-weight:800; 
+    letter-spacing: 1.1px;    
+}
+.experiencia-cuadro-general{
+    display: flex;
+    gap: 25px;
+}
+.clientes-text div{
+    padding-bottom: 15px;
+    font-weight: 400;    
+}
+.clientes-text p{
+    font-weight: 300;
+    font-size: 15px;    
+    letter-spacing: 1px;    
+}
+/* Acá edito galeria.html */
+#galeria{
+    margin: 25px;
+    text-align: justify;
+    justify-content: center;
+    flex-wrap: wrap;    
+}
+.galaria-h2{
+    padding-bottom: 25px;
+    font-size: 25px; 
+    font-weight:800; 
+    letter-spacing: 1.1px;    
+}
+.galeria-h3{
+    padding-bottom: 25px;
+    font-weight: 600;
+    font-size: 20px;    
+    letter-spacing: 1.1px;
+}
+.galeria-p{
+    padding-bottom: 25px;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.6;    
+}
+.galeria-pics{
+    width: 100%;
+    height: auto;
+    border-radius: 5%;
+}
+.galeria-cuadro{
+    display: grid;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+/* Este código lo agregue con ChatGpt porque no encontraba videos que me explique como hacerlo con la idea que tenía de escribirlo sobre la imágen */
+.galeria-pics,
+.galeria-cuadro-texto {
+    grid-area: 1 / 1;
+}
+.galeria-pics {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5%;
+    min-height: 350px;
+    object-fit: cover;
+}
+.galeria-cuadro-texto {
+    align-self: end;
+    padding: 25px;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+.galeria-cuadro-texto h3 {
+    margin: 0 0 10px;
+}
+.galeria-cuadro-texto h4 {
+    margin: 0 0 12px;
+}
+/* ---------------------------------------------------------------------------------- */
+.galeria-cuadros{
+    display: flex;
+    gap: 25px;
+}
+/* Acá edito nosotros.html */
+#nosotros{
+    margin: 25px;
+    text-align: justify;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+#nosotros h1{
+    padding-bottom: 25px;
+    font-size: 35px; 
+    font-weight:800; 
+    letter-spacing: 1.1px;
+}
+#nosotros h2{
+    padding-bottom: 25px;
+    font-size: 25px; 
+    font-weight:800; 
+    letter-spacing: 1.1px;     
+}
+#nosotros h3{
+    padding-bottom: 25px;
+    font-weight: 600;
+    font-size: 20px;    
+    letter-spacing: 1.1px;    
+}
+#nosotros p{
+    padding-bottom: 25px;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.6;     
+}

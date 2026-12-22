@@ -19,6 +19,8 @@ naturavia/
 ├── src/
 │   ├── assets/
 │   │   └── img/
+│   ├── router/
+│   │   ├── App.jsx
 │   ├── components/
 │   │   ├── Navbar.jsx
 │   │   ├── Footer.jsx
@@ -26,7 +28,7 @@ naturavia/
 │   │   ├── Card.jsx
 │   │   ├── Gallery.jsx
 │   │   └── Contact.jsx
-│   ├── pages/
+│   ├── views/
 │   │   ├── Inicio.jsx
 │   │   ├── Destinos.jsx
 │   │   ├── Experiencias.jsx
@@ -35,7 +37,6 @@ naturavia/
 │   │   └── Contacto.jsx
 │   ├── styles/
 │   ├── hooks/
-│   ├── App.jsx
 │   └── main.jsx
 ├── index.html
 ├── package.json
