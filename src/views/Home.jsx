@@ -2,7 +2,7 @@ import {Link} from "react-router-dom"
 import React from "react"
 
 const Home = () =>{
-    return (<main>
+    return <><main>
       <h2 className="h2index">
         EXPLORÁ SIN LÍMITES <span className="logo">────</span>
       </h2>
@@ -63,7 +63,7 @@ const Home = () =>{
           </div>
         </div>
       </section>
-    </main>)
+    </main></>
 }
 
 export { Home }
