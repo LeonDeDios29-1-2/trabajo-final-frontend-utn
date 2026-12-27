@@ -22,14 +22,14 @@ naturavia/
 │   ├── router/
 │   │   ├── App.jsx
 │   ├── components/
-│   │   ├── Navbar.jsx
+│   │   ├── NavbarHeader.jsx
 │   │   ├── Footer.jsx
 │   │   ├── Layout.jsx
 │   │   ├── Card.jsx
 │   │   ├── Gallery.jsx
 │   │   └── Contact.jsx
 │   ├── views/
-│   │   ├── Inicio.jsx
+│   │   ├── Home.jsx
 │   │   ├── Destinos.jsx
 │   │   ├── Experiencias.jsx
 │   │   ├── Asesores.jsx
