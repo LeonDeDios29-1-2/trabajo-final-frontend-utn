@@ -22,7 +22,7 @@ const Home = () =>{
             </p>
           </div>
           <div className="botones">
-            <Link to="/destinos" className="boton1">
+            <Link to="/places" className="boton1">
               Explorá destinos →
             </Link>
             <Link to="/experiencias" className="boton2">
@@ -40,22 +40,22 @@ const Home = () =>{
               presupuesto. Desde playas paradisíacas y montañas imponentes hasta
               ciudades llenas de historia y cultura, queremos que cada aventura
               sea única.
-            </p>{" "}
+            </p>
             <p>
               Entendemos que cada viajero tiene expectativas diferentes. Por
               eso, contamos con agentes especializados que te acompañan en la
               elección de paquetes turísticos, brindándote información clara,
               atención personalizada y opciones para disfrutar al máximo de tus
               vacaciones.
-            </p>{" "}
+            </p>
             <p>
               Nos esforzamos para aforcerte unas experiencias que combinen
               aventura, descanso, naturaleza y cultura, permitiéndote explorar
               el mundo de una manera cómoda y organizada.
-            </p>{" "}
+            </p>
             <p>
               Ya sea que estés planeando una escapada de fin de semana, unas
-              vacaciones familiares o el viaje que siempre soñaste, en{" "}
+              vacaciones familiares o el viaje que siempre soñaste, en 
               <strong>NATURAVIA</strong> encontrarás inspiración y asesoramiento
               para hacerlo realidad.
             </p>
