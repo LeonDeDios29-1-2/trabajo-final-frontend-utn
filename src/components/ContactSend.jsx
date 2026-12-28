@@ -11,6 +11,10 @@ const contactForm = {
 const ContactSend = () => {
     const [dateForm, setDateForm] = useState(contactForm)
     const [sendingForm, setSendingForm] = useState(false)
+    const [saveContac, setSaveContac] = useState(() => {
+        const save = localStorage.getItem("Consultas")
+        return save ? JSON.parse(save) : []
+    })
     const refreshEvent = (event) =>{
         const { name, type, value, checked } = event.target
         const valueType = type === "checkbox" ? checked : value
@@ -20,6 +24,11 @@ const ContactSend = () => {
     }
     const send = (event) => {
         event.preventDefault()
+        const newContact = [...saveContac, dateForm]
+        localStorage.setItem(
+            "consultas",
+            JSON.stringify(newContact)
+        )
         setSendingForm(true)
         console.log("Submit", dateForm )
     }
