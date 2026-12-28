@@ -29,13 +29,14 @@ naturavia/
 │   │   ├── Layout.jsx
 │   │   ├── Card.jsx
 │   │   ├── Gallery.jsx
+│   │   ├── Login.jsx
 │   │   └── ContactSend.jsx
 │   ├── views/
 │   │   ├── Home.jsx
-│   │   ├── Destinos.jsx
-│   │   ├── Experiencias.jsx
-│   │   ├── Asesores.jsx
-│   │   ├── Nosotros.jsx
+│   │   ├── Place.jsx
+│   │   ├── Experience.jsx
+│   │   ├── Advisors.jsx
+│   │   ├── AboutUs.jsx
 │   │   └── Contact.jsx
 │   ├── styles/
 │   │   └── index.css
