@@ -1,3 +1,4 @@
+import { ContactSend } from "../components/ContactSend"
 const Contact = () => {
     return <>
         <main>
@@ -9,7 +10,7 @@ const Contact = () => {
         <div className="lectura contacto-p">
           <p>
             Si no encontraste la información que buscabas en el Centro de ayuda,
-            podrás comunicarte a través de nuestros canales oficiales. En 
+            podrás comunicarte a través de nuestros canales oficiales. En{" "} 
             <strong className="logo">NATURAVIA</strong> sabemos que cada viaje
             comienza con una ilusión y queremos ayudarte a convertirla en
             realidad.
@@ -37,7 +38,7 @@ const Contact = () => {
           </p>
         </div>
         <div className="formulario" id="formulario" tabIndex={-1}>
-          
+          <ContactSend/>
         </div>
       </section>
     </main>

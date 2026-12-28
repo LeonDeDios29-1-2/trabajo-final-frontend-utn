@@ -323,22 +323,11 @@ filter: drop-shadow(0 35px 45px white);
     font-weight: 600;
     text-shadow: 0 1px 4px #001620;
 }
+.campo:has(textarea) {
+    grid-column: 1 / -1;
+}
 .entrada {
     position: relative;
-}
-.entrada svg {
-    position: absolute;
-    left: 15px;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 19px;
-    height: 19px;
-    fill: none;
-    stroke: #29765d;
-    stroke-width: 1.8;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    pointer-events: none;
 }
 .campo input, .campo textarea {
     display: block;
@@ -352,12 +341,18 @@ filter: drop-shadow(0 35px 45px white);
     caret-color: #197453;
     transition: background-color 0.2s, box-shadow 0.2s;
 }
+.entrada {
+    display: flex;
+    width: 100%;
+}
+.entrada textarea {
+    height: 150px;
+    resize: none;
+    overflow-y: auto;
+    line-height: 1.5;
+}
 .campo input {
     padding-left: 45px;
-}
-.campo textarea {
-    resize: vertical;
-    min-height: 115px;
 }
 .campo input::placeholder, .campo textarea::placeholder {
     color: #526962;
