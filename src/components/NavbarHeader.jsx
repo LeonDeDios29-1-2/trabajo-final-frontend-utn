@@ -1,5 +1,6 @@
 import { useRef, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
+import { Login } from "./Login";
 
 const NavbarHeader = () => {
     const [abierto, setAbierto] = useState(false);
@@ -39,9 +40,6 @@ const NavbarHeader = () => {
           onClick={() => setAbierto(false)}
         >
           <div className="navtex">
-            <NavLink className="solo-movil" to="/">
-              Inicio
-            </NavLink>
             <NavLink to="/destinos">Destino</NavLink>
             <NavLink to="/experiencias">Testimonios</NavLink>
             <NavLink className="solo-movil" to="/nosotros">
@@ -50,11 +48,14 @@ const NavbarHeader = () => {
             <NavLink className="solo-movil" to="/contacto">
               Contacto
             </NavLink>
+              <NavLink className="solo-movil" to="/asesores">
+                Planificá tu viaje
+              </NavLink>
           </div>
           <div className="navheader">
-            <NavLink to="/asesores" className="navtex2">
-              Planificá tu viaje
-            </NavLink>
+            <div>
+            <Login />
+            </div>
           </div>
         </div>
       </nav>

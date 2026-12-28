@@ -10,13 +10,10 @@ const Experience = () => {
           <h2 className="experiencias-h2">
             Historias que inspiran nuevas aventuras
           </h2>
-          <a className="atajo" href="#historias">
-            Leer testimonios ↓
-          </a>
           <div className="lectura experiencias-p1">
             <p>
               Cada viaje tiene una historia que contar y cada destino deja
-              recuerdos únicos. En <strong className="logo">NATURAVIA</strong> 
+              recuerdos únicos. En <strong className="logo">NATURAVIA</strong>{" "} 
               creemos que las mejores recomendaciones vienen de quienes ya
               vivieron la experiencia de descubrir lugares extraordinarios.
             </p>

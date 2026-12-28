@@ -16,26 +16,29 @@ El proyecto deberá contar con navegación entre diferentes páginas, componente
 
 naturavia/
 ├── public/
-├── src/
-│   ├── assets/
+├── assets/
 │   │   └── img/
+│   │   └── emulador-de-redes/
+├── src/
+│   │
 │   ├── router/
-│   │   ├── App.jsx
+│   │   └── App.jsx
 │   ├── components/
 │   │   ├── NavbarHeader.jsx
 │   │   ├── Footer.jsx
 │   │   ├── Layout.jsx
 │   │   ├── Card.jsx
 │   │   ├── Gallery.jsx
-│   │   └── Contact.jsx
+│   │   └── ContactSend.jsx
 │   ├── views/
 │   │   ├── Home.jsx
 │   │   ├── Destinos.jsx
 │   │   ├── Experiencias.jsx
 │   │   ├── Asesores.jsx
 │   │   ├── Nosotros.jsx
-│   │   └── Contacto.jsx
+│   │   └── Contact.jsx
 │   ├── styles/
+│   │   └── index.css
 │   ├── hooks/
 │   └── main.jsx
 ├── index.html
@@ -44,4 +47,4 @@ naturavia/
 
 # Desarrollo
 
-Decidí reutilizar el proyecto de trabajo Intermedio para emigrarlo a [React], así podía mas concentrarme en el código de [React] y no tanto en [HTML].
+Decidí reutilizar el proyecto de trabajo Intermedio Github=[https://github.com/LeonDeDios29-1-2/trabajo-practico-intermedio], URL=[https://naturavia.vercel.app/] para emigrarlo a [React], así podía mas concentrarme en el código de [React] y no tanto en [HTML].

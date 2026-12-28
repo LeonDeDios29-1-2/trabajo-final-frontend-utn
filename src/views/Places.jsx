@@ -10,9 +10,6 @@ const Places = () => {
         <h3 className="galeria-h3">
           La naturaleza tiene un destino esperando por vos
         </h3>
-        <a className="atajo" href="#paisajes">
-          Ver galería ↓
-        </a>
         <div className="lectura galeria-p">
           <p>
             <strong>Argentina</strong> está lleno de lugares extraordinarios que

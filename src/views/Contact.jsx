@@ -4,9 +4,6 @@ const Contact = () => {
         <main>
       <section id="contacto" className="contacto2">
         <h2 className="contacto-h2">¡ESCRIBENOS!</h2>
-        <a className="atajo" href="#formulario">
-          Ir al formulario ↓
-        </a>
         <div className="lectura contacto-p">
           <p>
             Si no encontraste la información que buscabas en el Centro de ayuda,

@@ -82,6 +82,76 @@ nav {
 .boton-menu {
     display: none;
 }
+.navheader .navtex2 {
+    font-family: inherit;
+    font-size: 16px;
+    border: 0;
+    cursor: pointer;
+}
+.acceso-clientes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.sesion {
+    display: grid;
+    gap: 5px;
+    text-align: center;
+}
+.sesion span {
+    max-width: clamp(185px, calc(100vw - 780px), 340px);
+    overflow-wrap: anywhere;
+    line-height: 1.35;
+    font-size: 14px;
+}
+.sesion .navtex2 {
+    justify-self: center;
+    width: auto;
+    min-height: 34px;
+    padding: 8px 16px;
+    font-size: 14px;
+    letter-spacing: 0.4px;
+}
+.login {
+    margin: auto;
+    width: min(410px, 92vw);
+    padding: clamp(18px, 5vw, 30px);
+    color: white;
+    background: #08252d;
+    border: 1px solid #83d6a86b;
+    border-radius: 20px;
+}
+.login::backdrop {
+    background: #001620b8;
+}
+.login form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+}
+.login p {
+    line-height: 1.5;
+    color: #c7deda;
+}
+.login input {
+    min-width: 0;
+    padding: 14px;
+    font: inherit;
+    border: none;
+    border-radius: 14px;
+    background: #f8fffc;
+}
+.login input:focus {
+    outline: 3px solid var(--verde);
+    outline-offset: 2px;
+}
+.login .acciones {
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
 /* Acá edito el footer donde lo aplico en todas las multipague */
 footer{
     display: flex;
@@ -566,4 +636,378 @@ filter: drop-shadow(0 35px 45px white);
     font-weight: 400;
     font-size: 17px;
     line-height: 1.6;     
+}
+/* Acá edito para tablet y celulares */
+@media (max-width: 1100px) {
+    .text1 h3 {
+        padding-right: 0;
+        text-align: left;
+    }
+    .botones {
+        padding-inline: 0;
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+    .experiencia-cuadro-general, .galeria-cuadros {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .experiencias-cliente-pic {
+        display: block;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        padding: 0;
+        margin-bottom: 16px;
+        border-radius: 20px;
+    }
+    .clientes-text h3 {
+        color: var(--verde);
+        font-size: 14px;
+        letter-spacing: 1px;
+        margin-bottom: 6px;
+    }
+    .clientes-text h4 {
+        font-size: 19px;
+        line-height: 1.35;
+    }
+    .clientes-text p, .asesor-p, .galeria-cuadro-texto p {
+        font-size: 16px;
+        line-height: 1.55;
+        letter-spacing: normal;
+        font-weight: 400;
+    }
+    /* El texto se apoya en el borde inferior de la foto y puede crecer hacia abajo. */
+    .galeria-cuadro {
+        display: block;
+        background: #08252de6;
+    }
+    .galeria-pics {
+        min-height: 0;
+        aspect-ratio: 3 / 2;
+        border-radius: 0;
+    }
+    .galeria-cuadro-texto {
+        position: relative;
+        margin-top: -48px;
+        padding: 44px 18px 20px;
+        background: linear-gradient(transparent, #08252d 48px);
+        text-align: left;
+    }
+    .galeria-cuadro-texto h3 {
+        font-size: 21px;
+        line-height: 1.25;
+    }
+    .galeria-cuadro-texto h4 {
+        color: var(--verde);
+        line-height: 1.4;
+    }
+    footer {
+        padding-inline: 25px;
+    }
+    .accesosdirectos a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+    }
+}
+
+@media (max-width: 900px) {
+    body {
+        margin: 0;
+        padding: 0 clamp(18px, 5vw, 42px);
+        height: auto;
+        background: #061f2a;
+    }
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background: linear-gradient(165deg, #021922ad, #021c27cc 70%),
+                    url("/assets/img/paisaje5.jpg") 56% center / cover no-repeat;
+    }
+    nav {
+        flex-wrap: wrap;
+        padding: 14px 0;
+        border-bottom: 1px solid #ffffff38;
+    }
+    .logoN h1 {
+        font-size: clamp(20px, 5.7vw, 28px);
+    }
+    .boton-menu {
+        display: grid;
+        place-content: center;
+        gap: 5px;
+        width: 46px;
+        height: 46px;
+        border: 1px solid #ffffff66;
+        border-radius: 15px;
+        background: #05253080;
+        cursor: pointer;
+    }
+    .boton-menu span {
+        width: 22px;
+        height: 2px;
+        background: white;
+    }
+    .boton-menu[aria-expanded="true"] span:first-child {
+        transform: translateY(7px) rotate(45deg);
+    }
+    .boton-menu[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+    }
+    .boton-menu[aria-expanded="true"] span:last-child {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+    .menu {
+        display: none;
+    }
+    .menu.abierto {
+        display: block;
+        width: 100%;
+        padding: 12px 0 6px;
+    }
+    .navtex {
+        flex-direction: column;
+        gap: 0;
+    }
+    .navtex a, .navtex2 {
+        display: flex;
+        align-items: center;
+        min-height: 48px;
+        font-size: 16px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+    }
+    .navtex a[aria-current="page"], .logo {
+        color: var(--verde);
+    }
+    .navtex2 {
+        justify-content: center;
+        margin-top: 12px;
+        padding: 12px;
+    }
+    main {
+        max-width: 700px;
+        margin: 0 auto;
+        padding-top: 32px;
+    }
+    #sectionIndex, #asesores, #contacto, #experiencias, #galeria, #nosotros {
+        margin: 0;
+        padding: 0;
+        text-align: left;
+    }
+    main :is(h1, h2, h3, h4) {
+        text-wrap: balance;
+        line-height: 1.2;
+    }
+    #nosotros h1, .experiencias-h1, .galaria-h2, #asesores h2, .contacto-h2 {
+        font-size: clamp(27px, 7.3vw, 35px);
+        padding: 0 0 18px;
+        letter-spacing: 0.3px;
+    }
+    #nosotros h2, .experiencias-h2, .experiencias-cliente-h2, .text2 h3 {
+        font-size: 23px;
+        padding-bottom: 16px;
+    }
+    #nosotros h3, .galeria-h3, .experiencias-p2 {
+        font-size: 19px;
+        letter-spacing: 0.3px;
+        line-height: 1.4;
+        padding-bottom: 14px;
+    }
+    #nosotros h3 {
+        color: var(--verde);
+    }
+    .lectura p, #nosotros p, .galeria-p, .asesores-p, .texto, .subtexto {
+        display: block;
+        font-size: 16px;
+        line-height: 1.6;
+        letter-spacing: normal;
+        font-weight: 400;
+        text-align: left;
+        text-wrap: pretty;
+    }
+    .lectura p + p {
+        margin-top: 14px;
+    }
+    .atajo {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        align-self: flex-start;
+        margin: -6px 0 14px;
+        color: var(--verde);
+        font-weight: 600;
+        text-underline-offset: 5px;
+    }
+    #paisajes, #historias, #formulario {
+        scroll-margin-top: 18px;
+    }
+    /* Inicio */
+    .h2index {
+        padding: 0 0 18px;
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+    #sectionIndex {
+        flex-direction: column;
+        gap: 36px;
+    }
+    .text1, .text2 {
+        width: 100%;
+    }
+    .text1 h3 {
+        font-size: clamp(35px, 10.6vw, 62px);
+        line-height: 1.08;
+        letter-spacing: -0.8px;
+        padding-bottom: 20px;
+        max-width: 16ch;
+    }
+    .hogar {
+        display: block;
+    }
+    .texto {
+        padding-bottom: 16px;
+    }
+    .botones {
+        padding: 24px 0 0;
+    }
+    .botones a {
+        text-align: center;
+        padding: 15px 20px;
+    }
+    .navtex2, .botones a {
+        color: #062b27;
+        background-color: var(--verde-claro-oscuro);
+        font-weight: 600;
+    }
+        .navheader > .navtex2 {
+        width: 100%;
+    }
+    .sesion .navtex2 {
+        min-height: 42px;
+        margin-top: 4px;
+    }
+    .sesion span {
+        max-width: 80vw;
+        margin: 12px auto 0;
+    }
+    .text2 {
+        border-top: 1px solid #ffffff38;
+        padding-top: 28px;
+    }
+    .perfil-asesores {
+        gap: 28px;
+    }
+    .asesor {
+        gap: 18px;
+        align-items: center;
+    }
+    .picasesor {
+        width: 132px;
+        aspect-ratio: 1;
+        object-fit: cover;
+        padding: 0;
+    }
+    .asesor-h3, .asesor-p {
+        width: 100%;
+        padding: 0;
+        text-align: left;
+    }
+    .asesor-h3 {
+        font-size: 19px;
+        letter-spacing: normal;
+        padding-bottom: 10px;
+    }
+    .form-casillas {
+        grid-template-columns: 1fr;
+    }
+    .ofertas {
+        min-height: 44px;
+    }
+    footer {
+        margin-top: 36px;
+        padding: 24px 0 max(24px, env(safe-area-inset-bottom));
+        border-top: 1px solid #ffffff38;
+        align-items: center;
+        gap: 18px;
+    }
+    .logofooter img {
+        width: 112px;
+        filter: drop-shadow(0 0 4px #fff9) drop-shadow(0 0 14px #fffa);
+    }
+    .redes, .accesosdirectos {
+        filter: none;
+    }
+    .redes h3, .accesosdirectos h3 {
+        font-size: 18px;
+        letter-spacing: 0.5px;
+        padding-bottom: 10px;
+    }
+    .redes img {
+        width: 46px;
+    }
+    .accesosdirectos a {
+        letter-spacing: normal;
+        font-weight: 400;
+    }
+}
+
+@media (max-width: 680px) {
+    .galeria-cuadros, .experiencia-cuadro-general {
+        grid-template-columns: 1fr;
+    }
+    .galeria-cuadros {
+        gap: 0;
+    }
+    .experiencia-cuadro-general {
+        gap: 32px;
+    }
+    .asesor {
+        flex-direction: column;
+        gap: 14px;
+    }
+    .asesor-h3, .asesor-p {
+        text-align: center;
+    }
+    .asesor + .asesor {
+        border-top: 1px solid #ffffff38;
+        padding-top: 26px;
+    }
+    footer {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        text-align: center;
+    }
+    .logofooter img {
+        width: clamp(84px, 26vw, 120px);
+    }
+    .accesosdirectos {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 12px;
+    }
+    .accesosdirectos h3 {
+        grid-column: 1 / -1;
+    }
+    .accesosdirectos a {
+        justify-content: center;
+    }
+        .acceso-clientes { justify-content: center; flex-wrap: wrap; }
+}
+
+@media (max-width: 580px) {
+    .botones, .acciones {
+        width: 100%;
+    }
+    .botones {
+        flex-direction: column;
+    }
+    .acciones button {
+        flex: 1;
+        padding-inline: 10px;
+    }
 }
