@@ -16,7 +16,7 @@ const Places = () => {
         <div className="lectura galeria-p">
           <p>
             <strong>Argentina</strong> está lleno de lugares extraordinarios que
-            merecen ser descubiertos. En 
+            merecen ser descubiertos. En{" "}
             <strong className="logo">NATURAVIA</strong> queremos acercarte a
             esos paisajes que sorprenden por su belleza, diversidad y capacidad
             de despertar tus emociones.
@@ -52,7 +52,7 @@ const Places = () => {
           Argentina tiene para ofrecerte.
         </h3>
         <p className="galeria-p">
-          Estos paisajes son los lugares más hermosos que tiene 
+          Estos paisajes son los lugares más hermosos que tiene{" "}
           <strong>Argentina</strong>. Desde montañas imponentes hasta playas
           paradisíacas, conocé destinos naturales que combinan aventura,
           tranquilidad y belleza en cada rincón del mundo.

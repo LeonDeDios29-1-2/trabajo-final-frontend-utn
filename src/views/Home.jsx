@@ -22,7 +22,7 @@ const Home = () =>{
             </p>
           </div>
           <div className="botones">
-            <Link to="/places" className="boton1">
+            <Link to="/destinos" className="boton1">
               Explorá destinos →
             </Link>
             <Link to="/experiencias" className="boton2">

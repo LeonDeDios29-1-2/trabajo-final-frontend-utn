@@ -25,12 +25,12 @@ body{
 .logo{
     color: var(--verde-oscuro);
 }
-nav{
+nav {
     padding: 10px 25px 0 25px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-
+    gap: 30px;
 }
 .logoN{
     color: inherit;
@@ -39,7 +39,7 @@ nav{
     font-weight:700; 
     letter-spacing:2px;
 }
-.navtex{
+.navtex {
     display: flex;
     gap: 20px;
 }
@@ -54,18 +54,33 @@ nav{
 .navtex a:hover {
     color: var(--verde);
 }
-.navtex2{
+.navtex2 {
     color: inherit;
     text-decoration: none;
     letter-spacing: 1px;
     background: var(--verde-oscuro);
     padding: 17px 20px;
     border-radius: 20px;
-    font-weight: 500;    
-    transition: color 0.3s;    
+    font-weight: 500;
+    transition: color 0.3s;
+    white-space: nowrap;
 }
 .navtex2:hover{
     background-color: var(--verde-claro-oscuro);
+}
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+    gap: 25px;
+}
+.navheader {
+    display: flex;
+    align-items: center;
+}
+.boton-menu {
+    display: none;
 }
 /* Acá edito el footer donde lo aplico en todas las multipague */
 footer{

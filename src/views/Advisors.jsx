@@ -1,4 +1,4 @@
-const Advisor = () => {
+const Advisors = () => {
     return <>
         <main>
       <section id="asesores">
@@ -65,4 +65,4 @@ const Advisor = () => {
     </main>
     </>
 }
-export { Advisor }
+export { Advisors }
