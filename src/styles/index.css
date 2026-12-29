@@ -396,9 +396,6 @@ filter: drop-shadow(0 35px 45px white);
 .campo:has(textarea) {
     grid-column: 1 / -1;
 }
-.entrada {
-    position: relative;
-}
 .campo input, .campo textarea {
     display: block;
     width: 100%;
@@ -421,9 +418,6 @@ filter: drop-shadow(0 35px 45px white);
     overflow-y: auto;
     line-height: 1.5;
 }
-.campo input {
-    padding-left: 45px;
-}
 .campo input::placeholder, .campo textarea::placeholder {
     color: #526962;
 }
@@ -441,11 +435,6 @@ filter: drop-shadow(0 35px 45px white);
     display: flex;
     align-items: center;
     gap: 12px;
-}
-.send {
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 18px;
 }
 .ofertas {
     cursor: pointer;
@@ -952,9 +941,6 @@ filter: drop-shadow(0 35px 45px white);
         color: #062b27;
         background-color: var(--verde-claro-oscuro);
         font-weight: 600;
-    }
-    .navheader > .navtex2 {
-        width: 100%;
     }
     .sesion .navtex2 {
         min-height: 42px;

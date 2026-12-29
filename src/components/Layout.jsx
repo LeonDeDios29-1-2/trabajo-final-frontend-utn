@@ -1,8 +1,10 @@
 import { Outlet } from "react-router-dom"
 import { NavbarHeader } from "./NavbarHeader"
 import { Footer } from "./Footer"
+import { UsePages } from "../hook/UsePages"
 
 const Layout = () => {
+    UsePages()
     return <>
     <NavbarHeader />
     <Outlet />
