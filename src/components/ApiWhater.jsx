@@ -1,4 +1,4 @@
-import { UseWhater } from "../hook/UseWather2.js"
+import { UseWhater } from "../hook/UseWather"
 
 const condicion = (codigo) => {
     if (codigo === 0) return "Despejado"
