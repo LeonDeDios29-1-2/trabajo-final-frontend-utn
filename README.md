@@ -20,7 +20,6 @@ naturavia/
 │   │   └── img/
 │   │   └── emulador-de-redes/
 ├── src/
-│   │
 │   ├── router/
 │   │   └── App.jsx
 │   ├── components/
@@ -44,6 +43,7 @@ naturavia/
 │   ├── data/
 │   │   └── placesData.js
 │   ├── hooks/
+│   │   ├── UsePages
 │   │   └── UseWather
 │   └── main.jsx
 ├── index.html
@@ -52,4 +52,14 @@ naturavia/
 
 # Desarrollo
 
-Decidí reutilizar el proyecto de trabajo Intermedio Github=[https://github.com/LeonDeDios29-1-2/trabajo-practico-intermedio], URL=[https://naturavia.vercel.app/] para emigrarlo a [React], así podía mas concentrarme en el código de [React] y no tanto en [HTML]. 
+Decidí reutilizar el proyecto de trabajo Intermedio Github=[https://github.com/LeonDeDios29-1-2/trabajo-practico-intermedio], URL=[https://naturavia.vercel.app/] para emigrarlo a [React], así podía mas concentrarme en el código de [React] y no tanto en [HTML]. En algunos códigos se utilizó mucho Codex para poder logra que funcione la API que había elegido. Me sirbió de mucho aprendizaje complejo y darme cuenta que falta muchas cosas por aprender.
+
+# Tecnología usada
+
+* HTML: Para la emulación de las redes, tanto como PC y Celular
+* CSS: Para darle estilos visuales a la web en Escritorio y en Celular.
+* React: Maquetado de [HTML], codigo de [JavaScript]
+* API: se utilizó la API de [https://open-meteo.com/] para obtener el clima en tiempo real para las imágenes de la Galería (Gallery).
+* ChatGPT: para consultas, soluciones, y armado de imágenes.
+* Github: para documentar el código [https://github.com/LeonDeDios29-1-2/trabajo-final-frontend-utn]
+* Vercel.com: Para alojar la Web. []

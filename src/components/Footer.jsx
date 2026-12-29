@@ -8,21 +8,21 @@ const Footer = () => {
       <div className="redes">
         <h3>Nuestras Redes</h3>
         <div>
-          <Link to="public\emulador-de-redes\INSTAGRAM.html" target="_blank">
+          <Link to="/emulador-de-redes/INSTAGRAM.html" target="_blank">
             <img
               src="/assets/img/Naturavia_Instagram.png"
               alt="imgagen red social de INSTAGRAM"
             />
             <span className="ocultar-texto">Instagram</span>
           </Link>
-          <Link to="public\emulador-de-redes\FACEBOOK.html" target="_blank">
+          <Link to="/emulador-de-redes/FACEBOOK.html" target="_blank">
             <img
               src="/assets/img/Naturavia_Facebook.png"
               alt="imgagen red social de FACEBOOK"
             />
             <span className="ocultar-texto">Facebook</span>
           </Link>
-          <Link to="public\emulador-de-redes\X.html" target="_blank">
+          <Link to="/emulador-de-redes/X.html" target="_blank">
             <img
               src="/assets/img/Naturavia_X.png"
               alt="imgagen red social de X"
