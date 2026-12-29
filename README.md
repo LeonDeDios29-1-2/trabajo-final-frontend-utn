@@ -62,4 +62,4 @@ Decidí reutilizar el proyecto de trabajo Intermedio Github=[https://github.com/
 * API: se utilizó la API de [https://open-meteo.com/] para obtener el clima en tiempo real para las imágenes de la Galería (Gallery).
 * ChatGPT: para consultas, soluciones, y armado de imágenes.
 * Github: para documentar el código [https://github.com/LeonDeDios29-1-2/trabajo-final-frontend-utn]
-* Vercel.com: Para alojar la Web. []
+* Vercel.com: Para alojar la Web. [https://naturavia.vercel.app/]
