@@ -24,9 +24,10 @@ const ContactSend = () => {
     }
     const send = (event) => {
         event.preventDefault()
+        setSaveContac(newContact)
         const newContact = [...saveContac, dateForm]
         localStorage.setItem(
-            "consultas",
+            "Consultas",
             JSON.stringify(newContact)
         )
         setSendingForm(true)

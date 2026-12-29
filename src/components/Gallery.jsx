@@ -1,4 +1,4 @@
-
+import { ApiCard } from "./ApiCards"
 const Gallery = (places) => {
     const columnas = [places.slice(0, 2), places.slice(2)]
     return <>
@@ -6,7 +6,7 @@ const Gallery = (places) => {
             {columnas.map((columna, indice) => (
                 <div key={indice}>
                     {columna.map((place) => (
-                        <Card
+                        <ApiCard
                             key={place.titulo}
                             latitud={place.latitud}
                             longitud={place.longitud}

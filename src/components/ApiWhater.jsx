@@ -1,4 +1,4 @@
-import { UseWhater } from "../hook/useWather" 
+import { UseWhater } from "../hook/useWather.js"
 
 const condicion = (codigo) => {
     if (codigo === 0) return "Despejado"
@@ -39,7 +39,7 @@ const ApiWhater = ({latitud, longitud}) => {
             Consultando el clima…
             </p>
         </>
-    const { current: actual, dialy: semana } = datos
+    const { current: actual, daily: semana } = datos
     return <>
         <section className="clima" aria-label="Clima del destino">
             <div className="clima-actual">

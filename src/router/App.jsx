@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { Home } from "../views/Home.jsx";
 import { Layout } from "../components/Layout.jsx"
 import { Places } from "../views/Places.jsx";
@@ -19,6 +19,7 @@ const App = () => {
                     <Route path="/asesores" element= {<Advisors />} />
                     <Route path="/contacto" element= {<Contact />} />
                     <Route path="/experiencias" element= {<Experience />} />
+                    <Route path="*" element={<Navigate to="/" replace />} />
                 </Route>              
             </Routes>
         </BrowserRouter>

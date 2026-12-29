@@ -15,7 +15,7 @@ const ApiCard = ({
         <h4>{ubicacion}</h4>
         <p>{descripcion}</p>
       </div>
-      
+      <ApiWhater latitud={latitud} longitud={longitud} />
     </article>
     </>
 }

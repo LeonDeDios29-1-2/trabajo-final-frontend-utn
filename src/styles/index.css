@@ -637,6 +637,69 @@ filter: drop-shadow(0 35px 45px white);
     font-size: 17px;
     line-height: 1.6;     
 }
+/* Acá edito todo lo referido al API (Whater) */
+.galeria-cuadros > div {
+    min-width: 0;
+    flex: 1;
+}
+.galeria-cuadro {
+    grid-template-columns: minmax(0, 1fr);
+    background-color: #08252d;
+}
+.clima {
+    grid-row: 2;
+    padding: 18px 25px;
+    background: #08252d;
+    border-top: 1px solid #83d6a855;
+    text-align: left;
+    line-height: 1.45;
+}
+.clima-actual, .clima-detalles {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 16px;
+}
+.clima-actual strong {
+    font-size: 26px;
+    color: var(--verde);
+}
+.clima-detalles {
+    margin: 4px 0 10px;
+    font-size: 15px;
+}
+.clima summary, .clima button {
+    color: var(--verde);
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+    padding: 12px 0;
+    background: none;
+    border: 0;
+}
+.clima small, .clima details p {
+    color: #c7deda;
+    font-size: 14px;
+}
+.clima a {
+    color: inherit;
+}
+.clima ul {
+    margin: 10px 0;
+}
+.clima li {
+    display: grid;
+    grid-template-columns: 68px 1fr auto;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    border-top: 1px solid #ffffff30;
+    font-size: 15px;
+}
+.clima li strong {
+    color: var(--verde);
+    white-space: nowrap;
+}
 /* Acá edito para tablet y celulares */
 @media (max-width: 1100px) {
     .text1 h3 {
@@ -710,8 +773,15 @@ filter: drop-shadow(0 35px 45px white);
         align-items: center;
         min-height: 44px;
     }
+        .clima li {
+        grid-template-columns: 1fr auto;
+        row-gap: 2px;
+    }
+    .clima li span {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
 }
-
 @media (max-width: 900px) {
     body {
         margin: 0;
@@ -883,7 +953,7 @@ filter: drop-shadow(0 35px 45px white);
         background-color: var(--verde-claro-oscuro);
         font-weight: 600;
     }
-        .navheader > .navtex2 {
+    .navheader > .navtex2 {
         width: 100%;
     }
     .sesion .navtex2 {
@@ -953,8 +1023,15 @@ filter: drop-shadow(0 35px 45px white);
         letter-spacing: normal;
         font-weight: 400;
     }
+    .clima li {
+        grid-template-columns: 1fr auto;
+        row-gap: 2px;
+    }
+    .clima li span {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
 }
-
 @media (max-width: 680px) {
     .galeria-cuadros, .experiencia-cuadro-general {
         grid-template-columns: 1fr;
@@ -996,9 +1073,17 @@ filter: drop-shadow(0 35px 45px white);
     .accesosdirectos a {
         justify-content: center;
     }
-        .acceso-clientes { justify-content: center; flex-wrap: wrap; }
+    .acceso-clientes { justify-content: center; flex-wrap: wrap;
+    }
+        .clima li {
+        grid-template-columns: 1fr auto;
+        row-gap: 2px;
+    }
+    .clima li span {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }        
 }
-
 @media (max-width: 580px) {
     .botones, .acciones {
         width: 100%;
@@ -1009,5 +1094,13 @@ filter: drop-shadow(0 35px 45px white);
     .acciones button {
         flex: 1;
         padding-inline: 10px;
+    }
+        .clima li {
+        grid-template-columns: 1fr auto;
+        row-gap: 2px;
+    }
+    .clima li span {
+        grid-column: 1 / -1;
+        grid-row: 2;
     }
 }

@@ -1,5 +1,5 @@
-
-
+import { PlacesData } from "../data/PlacesData"
+import { Gallery } from "../components/Gallery"
 const Places = () => {
     return <>
         <main>
@@ -17,25 +17,25 @@ const Places = () => {
             <strong className="logo">NATURAVIA</strong> queremos acercarte a
             esos paisajes que sorprenden por su belleza, diversidad y capacidad
             de despertar tus emociones.
-          </p>
+          </p>{" "}
           <p>
             Imaginá contemplar el amanecer entre montañas majestuosas, caminar
             por playas hermosas arenas de la Patagonia o recorrer senderos monte
             de Misiones, ríos y saltos que te enamora.
-          </p>
+          </p>{" "}
           <p>
             Cada destino ofrece una experiencia diferente. Las montañas invitan
             a la aventura y al contacto con la naturaleza; las playas son
             ideales para descansar y desconectarse de la rutina; mientras que
             los paisajes naturales y las ciudades históricas permiten conocer
             nuevas culturas y tradiciones.
-          </p>
+          </p>{" "}
           <p>
             Nuestra selección de destinos está pensada para diferentes estilos
             de viajeros. Tanto si buscás tranquilidad como si preferís
             actividades al aire libre, exploraciones y nuevas experiencias,
             queremos ayudarte a encontrar ese lugar especial.
-          </p>
+          </p>{" "}
           <p>
             A través de nuestros paquetes turísticos podrás conocer distintas
             opciones y elegir la aventura que mejor se adapte a tus
@@ -54,7 +54,7 @@ const Places = () => {
           paradisíacas, conocé destinos naturales que combinan aventura,
           tranquilidad y belleza en cada rincón del mundo.
         </p>
-
+      <Gallery PlacesData={PlacesData} />
       </section>
     </main>
     </>
