@@ -24,13 +24,14 @@ naturavia/
 │   ├── router/
 │   │   └── App.jsx
 │   ├── components/
-│   │   ├── NavbarHeader.jsx
+│   │   ├── ApiCards.jsx
+│   │   ├── ApiWhater.jsx
+│   │   ├── ContactSend.jsx
 │   │   ├── Footer.jsx
-│   │   ├── Layout.jsx
-│   │   ├── Card.jsx
 │   │   ├── Gallery.jsx
+│   │   ├── Layout.jsx
 │   │   ├── Login.jsx
-│   │   └── ContactSend.jsx
+│   │   └── NavbarHeader.jsx
 │   ├── views/
 │   │   ├── Home.jsx
 │   │   ├── Place.jsx
@@ -40,7 +41,10 @@ naturavia/
 │   │   └── Contact.jsx
 │   ├── styles/
 │   │   └── index.css
+│   ├── data/
+│   │   └── placesData.js
 │   ├── hooks/
+│   │   └── UseWather
 │   └── main.jsx
 ├── index.html
 ├── package.json
@@ -48,4 +52,4 @@ naturavia/
 
 # Desarrollo
 
-Decidí reutilizar el proyecto de trabajo Intermedio Github=[https://github.com/LeonDeDios29-1-2/trabajo-practico-intermedio], URL=[https://naturavia.vercel.app/] para emigrarlo a [React], así podía mas concentrarme en el código de [React] y no tanto en [HTML].
+Decidí reutilizar el proyecto de trabajo Intermedio Github=[https://github.com/LeonDeDios29-1-2/trabajo-practico-intermedio], URL=[https://naturavia.vercel.app/] para emigrarlo a [React], así podía mas concentrarme en el código de [React] y no tanto en [HTML]. 

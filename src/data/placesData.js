@@ -1,4 +1,4 @@
-const placesData = [
+const PlacesData = [
     {
     latitud: -23.2,
     longitud: -65.18,
@@ -37,4 +37,4 @@ const placesData = [
       "El Glaciar Perito Moreno es una de las grandes maravillas naturales de la Patagonia. Sus gigantescas paredes de hielo azul y sus impresionantes desprendimientos ofrecen un espectáculo inolvidable. Los visitantes pueden contemplarlo desde pasarelas panorámicas y disfrutar de un entorno natural extraordinario.",
   }
 ]
-export { placesData }
+export { PlacesData }
