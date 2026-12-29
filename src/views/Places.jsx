@@ -54,7 +54,7 @@ const Places = () => {
           paradisíacas, conocé destinos naturales que combinan aventura,
           tranquilidad y belleza en cada rincón del mundo.
         </p>
-      <Gallery PlacesData={PlacesData} />
+      <Gallery places={PlacesData} />
       </section>
     </main>
     </>

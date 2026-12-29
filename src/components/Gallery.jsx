@@ -1,5 +1,5 @@
 import { ApiCard } from "./ApiCards"
-const Gallery = (places) => {
+const Gallery = ({places}) => {
     const columnas = [places.slice(0, 2), places.slice(2)]
     return <>
         <div className="galeria-cuadros" id="paisajes" tabIndex={-1}>

@@ -2,7 +2,7 @@ import { useRef, useState } from "react";
 
 const password = "naturavia.cliente"
 const registrations = "naturavia.usuario"
-// Con ayuda de Codex
+// Con ayuda de Codex ↓↓↓↓↓
 const Login = () => {
     const windowsLogin = useRef(null)
     const [registration, setregistration] = useState(false)
@@ -29,16 +29,7 @@ const Login = () => {
         sessionStorage.removeItem(password)
         setClient(null)
     }
-    const reLogin = () => {
-        const oldUser = localStorage.getItem(registrations) || "[]"
-        const file = new Blob([oldUser], { type: "application/json" })
-        const link = document.createElement("a")
-        link.href = URL.createObjectURL(file)
-        link.download = "usuarios.json"
-        link.click()
-        setTimeout(() => URL.revokeObjectURL(link.href), 1000)
-    }
-    // Con ayuda de codex
+    // Con ayuda de codex ↑↑↑↑↑ 
     return <>
     {client ? (
         <div className="sesion">
